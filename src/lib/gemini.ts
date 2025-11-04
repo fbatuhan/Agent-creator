@@ -10,7 +10,7 @@ const genAI = new GoogleGenerativeAI(apiKey)
 
 export async function generatePrompt(userInput: string): Promise<string> {
   try {
-    const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' })
+    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-pro' })
 
     const masterPrompt = `You are an expert AI prompt engineer specializing in creating concise, effective instructions for AI agents.
 
